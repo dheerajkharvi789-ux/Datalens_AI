@@ -1,0 +1,7 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+plotly>=5.18.0
+google-generativeai>=0.5.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+AIzaSyBInnuJ8y7rEJka-eWG8b6NZhv4oz6bgOM
